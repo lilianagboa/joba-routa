@@ -1,0 +1,13 @@
+{
+  "files": {
+    "main.css": "/joba-routa/static/css/main.3cb21d04.css",
+    "main.js": "/joba-routa/static/js/main.6af9ca39.js",
+    "index.html": "/joba-routa/index.html",
+    "main.3cb21d04.css.map": "/joba-routa/static/css/main.3cb21d04.css.map",
+    "main.6af9ca39.js.map": "/joba-routa/static/js/main.6af9ca39.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.3cb21d04.css",
+    "static/js/main.6af9ca39.js"
+  ]
+}
